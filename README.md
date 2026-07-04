@@ -1,0 +1,2 @@
+# Kingthepalma-
+Trading analysis tool 
